@@ -75,7 +75,7 @@ function crearTarjetas() {
     card.classList.add("video-card");
     card.innerHTML = `
         <video width="200" height="150" controls>
-          <source src="videos/${video.nombre}" type="video/mp4">
+          <source src="public/videos/${video.nombre}" type="video/mp4">
           Tu navegador no soporta el elemento de video.
         </video>
         <h3>${video.titulo}</h3>
