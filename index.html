@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FloTYype</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="header.css" />
+    <link rel="stylesheet" href="icons.css" />
+    <link rel="stylesheet" href="ajustes.css" />
+    <link rel="stylesheet" href="leccionesTutoriales.css" />
+    <link rel="stylesheet" href="resultados.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="header">
+        <a id="flotype" href="/"
+          ><!-- <img src="logo-mecarapid.svg" alt="logo-mecarapid" /> -->FloType</a
+        >
+      </div>
+      <ul class="nav-links">
+        <li><button id="lecciones-button">Lecciones</button></li>
+        <li><button id="ajustes-button">Ajustes</button></li>
+        <li>
+          <a href="#"
+            ><span class="material-symbols-outlined"> account_circle </span></a
+          >
+        </li>
+      </ul>
+    </nav>
+    <div id="app">
+      <div id="params">
+        <button onclick="generarStringAleatorioTiempo() ">TIEMPO/s</button
+        ><input
+          type="number"
+          id="numeroTiempo"
+          value="10"
+          onchange="generarStringAleatorioTiempo() "
+        />
+        <button onclick="generarStringAleatorio()">PALABRAS</button
+        ><input
+          type="number"
+          id="numeroPalabras"
+          value="10"
+          onchange="generarStringAleatorio()"
+        /><button onclick="textos()">TEXTOS</button
+        ><select name="lecciones" id="lecciones">
+          <option disabled selected value="opcion1">LECCIONES</option>
+        </select>
+
+        <select name="practica" id="practica">
+          <option disabled selected value="opcion1">PRÁCTICA</option>
+        </select>
+      </div>
+      <div class="container">
+        <!-- Nuevo elemento para mostrar el tiempo -->
+        <div id="texto-inicio" class="texto-inicio"></div>
+        <input type="text" id="texto-usuario" autocomplete="off" />
+
+        <div id="botonReset">
+          <button id="reset" onclick="reiniciarPrueba()">
+            <span class="material-symbols-outlined"> chevron_right </span>
+          </button>
+          <button id="reset" onclick="reiniciarPruebaIgual()">
+            <span class="material-symbols-outlined"> sync </span>
+          </button>
+        </div>
+      </div>
+
+      <div id="resultado"></div>
+
+      <div id="ajustes-div">
+        <h2>Ajustes</h2>
+        <div>
+          <label for="background-color">Caracter correcto</label>
+          <input type="color" id="color-correcto" value="#00FF00" />
+          <label for="background-color">Caracter incorrecto</label>
+          <input type="color" id="color-incorrecto" value="#FF0000" />
+        </div>
+
+        <div>
+          <label for="background-color">Color de fondo:</label>
+          <input type="color" id="background-color" />
+        </div>
+
+        <div id="ajustesTextoInicio">
+          <div>
+            <label for="text-color">Color de texto:</label>
+            <input type="color" id="text-color" />
+          </div>
+          <div>
+            <label for="font-size">Tamaño de fuente:</label>
+            <input type="range" id="font-size" min="12" max="48" step="2" />
+          </div>
+          <div>
+            <label for="font-family">Fuente:</label>
+            <select id="font-family">
+              <option value="Arial, sans-serif">Arial</option>
+              <option value="Verdana, sans-serif">Verdana</option>
+              <option value="Helvetica, sans-serif">Helvetica</option>
+              <option value="Tahoma, sans-serif">Tahoma</option>
+              <option value="Trebuchet MS, sans-serif">Trebuchet MS</option>
+              <option value="Geneva, sans-serif">Geneva</option>
+              <option value="Arial Black, sans-serif">Arial Black</option>
+              <option value="Impact, sans-serif">Impact</option>
+              <option value="Georgia, serif">Georgia</option>
+              <option value="Times New Roman, Times, serif">
+                Times New Roman
+              </option>
+              <option value="Palatino Linotype, Book Antiqua, Palatino, serif">
+                Palatino
+              </option>
+              <option value="Courier New, Courier, monospace">
+                Courier New
+              </option>
+              <option value="Lucida Console, Monaco, monospace">
+                Lucida Console
+              </option>
+              <option value="Lucida Sans Unicode, Lucida Grande, sans-serif">
+                Lucida Sans
+              </option>
+              <option value="Arial Narrow, sans-serif">Arial Narrow</option>
+              <option value="Bookman Old Style, serif">
+                Bookman Old Style
+              </option>
+              <option value="Century Gothic, sans-serif">Century Gothic</option>
+              <option value="Garamond, serif">Garamond</option>
+              <option value="Copperplate, Copperplate Gothic Light, sans-serif">
+                Copperplate
+              </option>
+              <option value="Optima, sans-serif">Optima</option>
+              <option
+                value="Franklin Gothic Medium, Franklin Gothic, sans-serif"
+              >
+                Franklin Gothic
+              </option>
+              <option value="Rockwell, serif">Rockwell</option>
+              <option value="Consolas, monaco, monospace">Consolas</option>
+              <option value="Courier, monospace">Courier</option>
+              <option value="Gill Sans, Gill Sans MT, Calibri, sans-serif">
+                Gill Sans
+              </option>
+              <option value="Myriad Pro, Myriad, sans-serif">Myriad Pro</option>
+              <option value="Brush Script MT, cursive">Brush Script MT</option>
+              <option value="Segoe UI, Tahoma, Geneva, Verdana, sans-serif">
+                Segoe UI
+              </option>
+              <option value="Arial Rounded MT Bold, sans-serif">
+                Arial Rounded MT Bold
+              </option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Botón para cerrar ajustes -->
+        <button id="cerrar-ajustes-button">Cerrar</button>
+      </div>
+    </div>
+    <div id="videos-container" class="hidden">
+      <!-- Aquí se mostrarán las tarjetas de los videos -->
+    </div>
+
+    <div id="resultados-container" class="resultados-container hidden"></div>
+
+    <script src="tiempoPalabras.js"></script>
+    <script src="ajustes.js"></script>
+    <script src="textoPalabras.js"></script>
+    <script src="leccionesTutoriales.js"></script>
+    <script src="header.js"></script>
+    <script src="textos.js"></script>
+
+    <script src="textosLecciones.js"></script>
+    <script src="lecciones.js"></script>
+    <script src="script.js"></script>
+
+    <script src="resultados.js"></script>
+  </body>
+</html>

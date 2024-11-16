@@ -1,0 +1,61 @@
+.hidden {
+  display: none !important;
+}
+
+.video-card {
+  width: 25%;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px;
+  border: 2px solid black;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+#videos-container {
+  flex-wrap: wrap;
+  position: absolute;
+  width: 80%;
+  height: 80%;
+  overflow: auto;
+  display: flex;
+
+  justify-content: space-evenly;
+  top: 11%; /* Ajusta la posición vertical según sea necesario */
+  left: 10%; /* Ajusta la posición horizontal según sea necesario */
+  background-color: white; /* Color de fondo del contenedor */
+  border: 5px solid black; /* Borde del contenedor */
+  border-radius: 10px;
+  padding: 10px; /* Espaciado interno del contenedor */
+  z-index: 100; /* Asegura que esté por encima de otros elementos */
+}
+
+.cerrar-videos {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 2; /* Asegura que esté sobre el contenedor de videos */
+}
+
+#videos-container::-webkit-scrollbar {
+  width: 17px;
+  background-color: white; /* Fondo blanco */
+}
+
+#videos-container::-webkit-scrollbar-thumb {
+  background-color: #333; /* Scrollbar de color gris oscuro */
+  border-radius: 10px; /* Bordes redondeados */
+  border: 3px solid #ffffff; /* Borde del thumb */
+}
+
+#videos-container::-webkit-scrollbar-thumb:hover {
+  background-color: #666; /* Color del thumb al pasar el ratón sobre él */
+}

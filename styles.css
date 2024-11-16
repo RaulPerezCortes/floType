@@ -1,0 +1,135 @@
+body {
+  width: 100%;
+  height: 100%;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background-color: #f0f0f0;
+  overflow: hidden;
+}
+
+p {
+  margin: 0;
+}
+
+#flotype {
+  text-decoration: none;
+  color: black;
+  font-size: 2.4rem;
+  font-weight: bolder;
+  font-family: monospace;
+}
+
+#app {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+  align-items: center;
+}
+
+#params {
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-evenly;
+  gap: 0.3rem;
+}
+
+#params button {
+  font-size: 1rem;
+}
+
+#params select {
+  font-size: 1 rem;
+}
+
+.container {
+  margin: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  margin-top: 0;
+}
+
+#numeroPalabras,
+#numeroTiempo {
+  width: 40px;
+  border: none;
+}
+
+#theme-select {
+  margin-bottom: 20px;
+}
+
+.texto-inicio {
+  overflow: hidden;
+  max-height: 9rem;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  line-height: 1.5;
+}
+
+#texto-usuario {
+  width: 50%;
+  color: transparent;
+  font-size: 1px;
+  margin-bottom: 10px;
+  padding: 1px;
+  border: 1px solid black;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#texto-usuario:focus {
+  background-color: black;
+}
+
+button {
+  background-color: transparent;
+  border: none;
+}
+
+#botonReset {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 2rem;
+}
+
+#reset {
+  padding: 0;
+  color: rgb(105, 105, 105);
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  transition: all 300ms;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#reset:hover {
+  color: black;
+}
+
+.correcto {
+  background-color: rgb(24, 187, 24);
+}
+
+.incorrecto {
+  background-color: red;
+}

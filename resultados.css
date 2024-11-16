@@ -1,0 +1,43 @@
+.resultados-container {
+  position: absolute;
+  width: 70%;
+  height: 70%;
+  top: 20%;
+  left: 15%;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  z-index: 1000; /* Asegúrate de que esté por encima de otros elementos */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  font-size: 2rem;
+  text-align: center;
+  z-index: 1;
+}
+
+.resultados-container.hidden {
+  display: none;
+}
+
+.resultados {
+  width: 70%;
+  height: 70%;
+}
+
+#botonCerrarResultados {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 2; /* Asegura que esté sobre el contenedor de videos */
+}
+
+.wpm {
+  font-size: 5rem;
+}
